@@ -22,5 +22,13 @@ Please dive in and add your extension below. Suggest you include:
 
 ### Views
 
+#### OS Map View
+
+Ordnance Survey Map View 
+
+[http://oslabs.github.com/recline-view-osmap/](http://oslabs.github.com/recline-view-osmap/)
+
+A new map view using the Ordnance Survey OpenSpaces tile service. It supports both the free and paid for (pro) stacks. More info and docs are found on the github project page.
+
 
 ### Backends
