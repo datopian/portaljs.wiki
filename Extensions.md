@@ -20,9 +20,7 @@ Or you can just pull the latest recline.js directly from: http://okfnlabs.org/re
 
 ## List of Extensions
 
-Please add your extension below. Suggest you include:
-
-* Name / Title, Link, Description
+Please add your extension below. Suggest you include: Name / Title, Link, Description, Author
 
 ### Views
 
