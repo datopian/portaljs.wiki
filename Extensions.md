@@ -26,7 +26,19 @@ Or you can just pull the latest recline.js directly from: http://okfnlabs.org/re
 
 ## Views
 
-#### Ordnance Survey Map View
+#### Line graphs in nvd3
+
+Line graphs in [nvd3](http://nvd3.org/)
+
+* https://github.com/Moviri/recline/blob/master/src/extensions/views/view.nvd3.graph.js
+
+#### Kartograph
+
+Integration with [Kartograph](http://kartograph.org/)
+
+* https://github.com/Moviri/recline/blob/master/src/extensions/views/view.kartograph.js
+
+#### Map View using Ordnance Survey
 
 [http://oslabs.github.com/recline-view-osmap/](http://oslabs.github.com/recline-view-osmap/)
 
@@ -47,4 +59,3 @@ https://github.com/okfn/recline.backend.gdocs
 CouchDB backend for Recline.
 
 https://github.com/okfn/recline.backend.couchdb
-
