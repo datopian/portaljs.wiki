@@ -1,4 +1,8 @@
-Extensions are Views, Backends or other pieces of code that build on Recline but which do not ship as part of the core distribution.
+Extensions are Views, Backends or other pieces of code that build on Recline but which do not ship as part of the core distribution. Here we have:
+
+* Instructions on creating an extension
+* A list of existing extensions
+ * **If you have created an extension please add it to the list below**
 
 ## Creating an Extension
 
@@ -18,11 +22,9 @@ You may want to include recline as a submodule for testing purposes if you need 
 
 Or you can just pull the latest recline.js directly from: http://okfnlabs.org/recline/dist/recline.js
 
-## List of Extensions
+----
 
-Please add your extension below. Suggest you include: Name / Title, Link, Description, Author
-
-### Views
+## Views
 
 #### Ordnance Survey Map View
 
@@ -30,7 +32,9 @@ Please add your extension below. Suggest you include: Name / Title, Link, Descri
 
 A new map view using the Ordnance Survey OpenSpaces tile service. It supports both the free and paid for (pro) stacks. More info and docs are found on the github project page.
 
-### Backends
+----
+
+## Backends
 
 #### Google Docs
 
