@@ -31,6 +31,7 @@ Or you can just pull the latest recline.js directly from: http://okfnlabs.org/re
 Line graphs in [nvd3](http://nvd3.org/)
 
 * https://github.com/Moviri/recline/blob/master/src/extensions/views/view.nvd3.graph.js
+* https://github.com/NuCivic/recline.view.nvd3.js
 
 #### Kartograph
 
